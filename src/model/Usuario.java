@@ -3,23 +3,20 @@ package model;
 import model.enuns.Setor;
 
 public class Usuario {
-    private int ID;
+    private int id;
     private String nome;
     private Setor setor;
     private String contato;
     
-    public Usuario(int iD, String nome, Setor setor, String contato) {
-        ID = iD;
+    public Usuario(int id, String nome, Setor setor, String contato) {
+        this.id = id;
         this.nome = nome;
         this.setor = setor;
         this.contato = contato;
     }
 
     public int getID() {
-        return ID;
-    }
-    public void setID(int iD) {
-        ID = iD;
+        return id;
     }
     
     public String getNome() {
