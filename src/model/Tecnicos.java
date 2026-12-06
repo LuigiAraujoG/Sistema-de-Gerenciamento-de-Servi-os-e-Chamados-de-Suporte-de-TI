@@ -1,21 +1,25 @@
 package model;
 
+import java.util.UUID;
+
 import model.enuns.Situacao;
+import util.GeradorId;
 
 public class Tecnicos {
-    private int id;
+    private GeradorId geradorId = new GeradorId();
+    private String id;
     private String nome;
     private String especialidade;
     private Situacao situacao;
 
-    public Tecnicos(int id, String nome, String especialidade, Situacao situacao) {
-        this.id = id;
+    public Tecnicos(String nome, String especialidade, Situacao situacao) {
+        this.id = geradorId.gerarIdUuid();
         this.nome = nome;
         this.especialidade = especialidade;
         this.situacao = situacao;
     }
 
-    public int getID() {
+    public String getID() {
         return id;
     }
 
