@@ -7,19 +7,19 @@ import util.GeradorId;
 
 public class Tecnicos {
     private GeradorId geradorId = new GeradorId();
-    private String id;
+    private long id;
     private String nome;
     private String especialidade;
     private Situacao situacao;
 
     public Tecnicos(String nome, String especialidade, Situacao situacao) {
-        this.id = geradorId.gerarIdUuid();
+        this.id = geradorId.gerarProximoId();
         this.nome = nome;
         this.especialidade = especialidade;
         this.situacao = situacao;
     }
 
-    public String getID() {
+    public long getID() {
         return id;
     }
 

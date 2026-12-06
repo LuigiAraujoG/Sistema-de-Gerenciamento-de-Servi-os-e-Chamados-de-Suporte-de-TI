@@ -1,10 +1,11 @@
 package util;
 
-import java.util.UUID;;
+import java.util.concurrent.atomic.AtomicLong;
 
 public class GeradorId {
+    private final AtomicLong contador = new AtomicLong(0);
 
-    public String gerarIdUuid() {
-        return UUID.randomUUID().toString();
+    public long gerarProximoId() {
+        return contador.incrementAndGet();
     }
 }
