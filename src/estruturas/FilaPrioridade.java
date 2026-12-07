@@ -1,5 +1,7 @@
 package estruturas;
 
+import model.Chamado;
+
 import java.time.Duration;
 import java.time.LocalDateTime;
 
