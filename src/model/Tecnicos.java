@@ -1,7 +1,5 @@
 package model;
 
-import java.util.UUID;
-
 import model.enuns.Situacao;
 import util.GeradorId;
 
