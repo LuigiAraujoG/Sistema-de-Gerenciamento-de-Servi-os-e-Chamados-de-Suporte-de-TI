@@ -3,14 +3,14 @@ package model;
 import model.enuns.Situacao;
 import util.GeradorId;
 
-public class Tecnicos {
+public class Tecnico {
     private GeradorId geradorId = new GeradorId();
     private long id;
     private String nome;
     private String especialidade;
     private Situacao situacao;
 
-    public Tecnicos(String nome, String especialidade, Situacao situacao) {
+    public Tecnico(String nome, String especialidade, Situacao situacao) {
         this.id = geradorId.gerarProximoId();
         this.nome = nome;
         this.especialidade = especialidade;

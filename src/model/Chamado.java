@@ -23,7 +23,7 @@ public class Chamado {
     private  final Enums.NivelUrgencia urgencia;
     private final Enums.Prioridade prioridade;
     private Enums.StatusChamado status;
-    private Tecnicos tecnicoResponsavel;
+    private Tecnico tecnicoResponsavel;
 
     private String diagnostico; //RF14
     private String solucao; //TF14
@@ -168,11 +168,11 @@ public class Chamado {
         this.status = status;
     }
 
-    public Tecnicos getTecnicoResponsavel() {
+    public Tecnico getTecnicoResponsavel() {
         return tecnicoResponsavel;
     }
 
-    public void setTecnicoResponsavel(Tecnicos tecnicoResponsavel) {
+    public void setTecnicoResponsavel(Tecnico tecnicoResponsavel) {
         this.tecnicoResponsavel = tecnicoResponsavel;
     }
 
