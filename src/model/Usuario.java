@@ -1,21 +1,23 @@
 package model;
 
 import model.enuns.Setor;
+import util.GeradorId;
 
 public class Usuario {
-    private int id;
+    GeradorId geradorId = new GeradorId();
+    private String id;
     private String nome;
     private Setor setor;
     private String contato;
     
-    public Usuario(int id, String nome, Setor setor, String contato) {
-        this.id = id;
+    public Usuario(String nome, Setor setor, String contato) {
+        this.id = geradorId.gerarUuid();
         this.nome = nome;
         this.setor = setor;
         this.contato = contato;
     }
 
-    public int getID() {
+    public String getID() {
         return id;
     }
     
